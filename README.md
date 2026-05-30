@@ -251,6 +251,10 @@ Key operations:
 
 ## 📸 Screenshots
 
+### 🏠 Landing Page
+
+![DevFlow Blog Landing Page](./apps/blog%20screenshot.png)
+
 > *Run the project locally and navigate to `http://localhost:3000` to see the live UI.*
 
 | Page | Description |
@@ -260,7 +264,6 @@ Key operations:
 | `/blog/[slug]/[id]` | Full-width widescreen article view with comments |
 | `/user/posts` | Creator dashboard with status badges and pagination |
 | `/user/create-post` | Publishing editor with image upload and tag support |
-
 ---
 
 ## 📄 License
