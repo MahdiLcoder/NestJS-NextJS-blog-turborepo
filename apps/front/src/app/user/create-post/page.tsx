@@ -1,13 +1,19 @@
 import CreatePostContainer from "./_components/CreatePostContainer";
-import UpsertPostForm from "./_components/upsertPostForm";
 
 const CreatePostPage = () => {
   return (
-    <div className="bg-white shadow-md rounded-md p-6 max-w-2xl w-full">
-      <h2 className="text-lg text-center font-bold text-slate-700">
-        Create a New Post
-      </h2>
-      <CreatePostContainer />
+    <div className="w-full max-w-3xl mx-auto px-4 py-8">
+      <div className="bg-white border border-slate-100 shadow-xl rounded-2xl p-6 md:p-10">
+        <div className="flex flex-col items-center gap-1.5 mb-8 text-center pb-6 border-b border-slate-100">
+          <h2 className="text-3xl font-black text-slate-900 tracking-tight">
+            Create a New Post
+          </h2>
+          <p className="text-sm text-slate-400">
+            Share your latest technical insights and creative tutorials with the community
+          </p>
+        </div>
+        <CreatePostContainer />
+      </div>
     </div>
   );
 };

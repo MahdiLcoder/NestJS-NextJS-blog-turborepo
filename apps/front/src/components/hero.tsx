@@ -1,30 +1,57 @@
 const Hero = () => {
   return (
-    <div className="bg-gradient-to-br from-sky-500 to-indigo-500 text-white pt-12">
-      <div className="container justify-center mx-auto flex flex-col md:flex-row items-center flex-wrap px-3">
-        {/* Left col */}
-        <div className="flex flex-col w-full justify-center items-start md:w-2/5 text-center md:text-left">
-          <p className="capitalize tracking-wide w-full">
-            Explore insights , tutorials, and stories for curious minds like
-            yours
-          </p>
-          <h2 className="my-5 text-5xl font-bold leading-tight">
-            Welcome To Sakura Dev Blog
+    <div className="relative bg-gradient-to-b from-slate-950 to-slate-900 overflow-hidden text-white pt-24 md:pt-32">
+      {/* Dynamic blurred mesh gradient blobs */}
+      <div className="absolute top-1/4 left-10 w-[250px] md:w-[350px] h-[250px] md:h-[350px] bg-sky-500/10 rounded-full blur-3xl animate-pulse -z-10" />
+      <div className="absolute bottom-1/3 right-10 w-[300px] md:w-[450px] h-[300px] md:h-[450px] bg-indigo-500/10 rounded-full blur-3xl -z-10" />
+
+      <div className="container justify-center mx-auto flex flex-col md:flex-row items-center flex-wrap px-4 relative z-10 pb-8 md:pb-16">
+        {/* Left Column (Content) */}
+        <div className="flex flex-col w-full justify-center items-start md:w-1/2 text-left">
+          {/* Accent Badge */}
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-white/5 border border-white/10 text-sky-300 mb-6 shadow-xl backdrop-blur-md">
+            <span className="w-2.5 h-2.5 rounded-full bg-teal-400 animate-pulse" />
+            Fresh Tech Insights & Creative Tutorials
+          </div>
+
+          <h2 className="my-2 text-4xl md:text-6xl font-extrabold leading-tight tracking-tight">
+            <span className="block text-gray-400 text-lg md:text-xl font-semibold tracking-wider uppercase mb-1">Welcome To</span>
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-teal-300 to-indigo-400 font-black">
+              Mehdi Abidi Blog
+            </span>
           </h2>
 
-          <p className="capitalize leading-normal text-xl">
-            Join a community that thrives on learning, creating and growing
-            together.{" "}
+          <p className="leading-relaxed text-gray-300/90 text-lg mt-4 max-w-lg">
+            Join a community that thrives on learning, creating, and growing together. Explore in-depth tutorials, expert reviews, and developer stories.
           </p>
+
+          <div className="mt-8 flex flex-wrap gap-4 items-center w-full">
+            <a
+              href="#posts"
+              className="px-6 py-3 bg-gradient-to-r from-sky-500 via-sky-600 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-semibold rounded-xl shadow-lg shadow-sky-500/25 transition-all duration-300 transform hover:-translate-y-0.5"
+            >
+              Explore Articles
+            </a>
+            <a
+              href="#about"
+              className="px-6 py-3 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300"
+            >
+              Learn More
+            </a>
+          </div>
         </div>
 
-        {/* right col */}
-        <div className="w-full flex justify-center text-center py-7 md:w-3/5">
-          <img
-            src="/hero.png"
-            alt="hero section"
-            className="w-full md:w-3/5  "
-          />
+        {/* Right Column (Image Glass Card) */}
+        <div className="w-full flex justify-center text-center py-7 md:w-1/2 relative mt-8 md:mt-0">
+          <div className="relative group p-2.5 bg-white/5 border border-white/10 rounded-2xl shadow-2xl backdrop-blur-md w-full max-w-md md:max-w-lg transition-all duration-500 hover:scale-[1.02] hover:border-white/20">
+            {/* Ambient card background glow */}
+            <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/25 to-indigo-500/25 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl -z-10 blur-2xl animate-pulse" />
+            <img
+              src="/hero.png"
+              alt="hero section"
+              className="w-full h-auto object-cover rounded-xl shadow-inner transition-transform duration-500"
+            />
+          </div>
         </div>
       </div>
       <div className="relative -mt-10 lg:-mt-24">

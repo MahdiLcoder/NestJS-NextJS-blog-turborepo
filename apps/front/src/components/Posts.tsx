@@ -7,23 +7,32 @@ type Props = {
   currentPage: number;
   totalPages: number;
 };
+
 const Posts = (props: Props) => {
   return (
-    <section className="container m-8 max-w-5xl mx-auto">
-      <h2 className="text-5xl font-bold text-center text-gray-600  leading-tight">
-        Latest Posts
-      </h2>
-      <div className="h-1 mx-auto bg-gradient-to-r from-sky-500 to-indigo-500 w-96 mb-9 rounded-t-md mt-5"></div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <section id="posts" className="max-w-6xl mx-auto px-4 py-16 md:py-24">
+      <div className="text-center mb-12">
+        <span className="text-sky-500 text-xs font-bold uppercase tracking-widest block mb-2">
+          Featured Publications
+        </span>
+        <h2 className="text-4xl md:text-5xl font-black text-slate-900 tracking-tight">
+          Latest Publications
+        </h2>
+        <div className="h-1 mx-auto bg-gradient-to-r from-sky-400 via-sky-500 to-indigo-500 w-24 rounded-full mt-4"></div>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {props.posts.map((post) => (
           <PostCard key={post.id} {...post} />
         ))}
       </div>
-      <Pagination
-        className="mt-4"
-        currentPage={props.currentPage}
-        totalPages={props.totalPages}
-      />
+
+      <div className="mt-16 flex justify-center">
+        <Pagination
+          currentPage={props.currentPage}
+          totalPages={props.totalPages}
+        />
+      </div>
     </section>
   );
 };

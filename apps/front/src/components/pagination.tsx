@@ -24,35 +24,57 @@ const Pagination = ({
   });
 
   return (
-    <div className={cn("flex items-center justify-center gap-2", className)}>
-      {/* pervious page button */}
+    <div className={cn("flex items-center justify-center gap-1.5", className)}>
+      {/* previous page button */}
       {currentPage !== 1 && (
-        <button className={cn("rounded-md bg-slate-200 py-2 px-2")}>
-          <Link href={`?page=${currentPage - 1}`}>
-            <ChevronLeftIcon className="w-4" />
-          </Link>
-        </button>
+        <Link 
+          href={`?page=${currentPage - 1}`}
+          className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/60 text-slate-600 transition-all duration-200"
+        >
+          <ChevronLeftIcon className="w-4 h-4" />
+        </Link>
       )}
 
-      {pageNumbers.map((page, index) => (
-        <button
-          key={index}
-          className={cn("px-3 py-1 rounded-md transition hover:text-sky-600", {
-            "bg-slate-200": currentPage !== page && page !== "...",
-            "bg-blue-500 text-white": currentPage === page,
-            "cursor-not-allowed": page === "...",
-          })}
-        >
-          {page === "..." ? "..." : <Link href={`?page=${page}`}>{page}</Link>}
-        </button>
-      ))}
+      {pageNumbers.map((page, index) => {
+        const isCurrent = currentPage === page;
+        const isDots = page === "...";
+        
+        if (isDots) {
+          return (
+            <span 
+              key={index}
+              className="inline-flex items-center justify-center w-9 h-9 text-slate-400 font-medium cursor-default select-none"
+            >
+              ...
+            </span>
+          );
+        }
+
+        return (
+          <Link
+            key={index}
+            href={`?page=${page}`}
+            className={cn(
+              "inline-flex items-center justify-center w-9 h-9 text-sm font-bold rounded-xl transition-all duration-200",
+              {
+                "bg-gradient-to-tr from-sky-500 to-indigo-500 text-white shadow-md shadow-sky-500/10": isCurrent,
+                "bg-slate-50 hover:bg-slate-100 border border-slate-200/60 text-slate-600 hover:text-slate-800": !isCurrent,
+              }
+            )}
+          >
+            {page}
+          </Link>
+        );
+      })}
+
       {/* next page button */}
       {currentPage !== totalPages && (
-        <button className="rounded-md bg-slate-200 py-2 px-2">
-          <Link href={`?page=${currentPage + 1}`}>
-            <ChevronRightIcon className="w-4" />
-          </Link>
-        </button>
+        <Link 
+          href={`?page=${currentPage + 1}`}
+          className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/60 text-slate-600 transition-all duration-200"
+        >
+          <ChevronRightIcon className="w-4 h-4" />
+        </Link>
       )}
     </div>
   );
