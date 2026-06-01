@@ -15,13 +15,13 @@ Failed to compile.
 3:8  Error: 'DOMPurify' is defined but never used.  @typescript-eslint/no-unused-vars
 
 ./src/app/blog/[slug]/[id]/_components/addComment.tsx
-44:6  Warning: React Hook useEffect has missing dependencies: 'props' and 'toast'. Either include them or remove the dependency array. However, 'props' will change when *any* prop changes, so the preferred fix is to destructure the 'props' object outside of the useEffect call and refer to those specific props inside useEffect.  react-hooks/exhaustive-deps
+45:6  Warning: React Hook useEffect has missing dependencies: 'props' and 'toast'. Either include them or remove the dependency array. However, 'props' will change when *any* prop changes, so the preferred fix is to destructure the 'props' object outside of the useEffect call and refer to those specific props inside useEffect.  react-hooks/exhaustive-deps
+
+./src/app/blog/[slug]/[id]/_components/commentCard.tsx
+14:13  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
 
 ./src/app/blog/[slug]/[id]/_components/comments.tsx
 5:10  Error: 'comment' is defined but never used.  @typescript-eslint/no-unused-vars
-
-./src/app/blog/[slug]/[id]/page.tsx
-3:8  Error: 'DOMPurify' is defined but never used.  @typescript-eslint/no-unused-vars
 
 ./src/app/layout.tsx
 4:8  Error: 'DesktopNavbar' is defined but never used.  @typescript-eslint/no-unused-vars
@@ -29,27 +29,36 @@ Failed to compile.
 ./src/app/user/create-post/_components/upsertPostForm.tsx
 25:6  Warning: React Hook useEffect has a missing dependency: 'toast'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
 
-./src/app/user/create-post/page.tsx
-2:8  Error: 'UpsertPostForm' is defined but never used.  @typescript-eslint/no-unused-vars
-
 ./src/app/user/posts/@modal/(.)[id]/delete/page.tsx
 15:8  Error: 'Link' is defined but never used.  @typescript-eslint/no-unused-vars
 
 ./src/app/user/posts/[id]/delete/page.tsx
-24:29  Error: 'formData' is defined but never used.  @typescript-eslint/no-unused-vars
+25:29  Error: 'formData' is defined but never used.  @typescript-eslint/no-unused-vars
 
 ./src/app/user/posts/[id]/update/_components/UpdatePostContainer.tsx
 4:10  Error: 'saveNewPost' is defined but never used.  @typescript-eslint/no-unused-vars
 
+./src/app/user/posts/[id]/update/page.tsx
+22:29  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/app/user/posts/_components/PostListItem.tsx
+2:10  Error: 'CheckIcon' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/Profile.tsx
+4:10  Error: 'Avatar' is defined but never used.  @typescript-eslint/no-unused-vars
+5:10  Error: 'AvatarFallback' is defined but never used.  @typescript-eslint/no-unused-vars
+5:26  Error: 'AvatarImage' is defined but never used.  @typescript-eslint/no-unused-vars
+24:15  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
 ./src/components/hero.tsx
-23:11  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+49:13  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
 
 ./src/components/navbar.tsx
-6:14  Error: The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+8:14  Error: The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
 - If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
 - If you want a type meaning "any object", you probably want `object` instead.
 - If you want a type meaning "any value", you probably want `unknown` instead.  @typescript-eslint/no-empty-object-type
-7:23  Error: 'props' is defined but never used.  @typescript-eslint/no-unused-vars
+9:23  Error: 'props' is defined but never used.  @typescript-eslint/no-unused-vars
 
 ./src/hooks/use-toast.ts
 21:7  Error: 'actionTypes' is assigned a value but only used as a type.  @typescript-eslint/no-unused-vars
