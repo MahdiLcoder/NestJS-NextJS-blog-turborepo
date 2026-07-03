@@ -1,4 +1,4 @@
-# DevFlow Blog
+# Blogify
 
 > A full-stack, production-grade personal blogging platform built with a modern monorepo architecture — featuring a NestJS GraphQL API, Next.js 15 App Router frontend, JWT-based authentication, and cloud image storage.
 
